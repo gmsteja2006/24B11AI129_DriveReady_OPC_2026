@@ -1,0 +1,8 @@
+table_id,zone,capacity,slot_time,status,last_verified_at
+T-01,indoor,2,19:00,available,2026-11-27T18:00:00+05:30
+T-02,indoor,4,19:30,booked,2026-11-27T18:00:00+05:30
+T-03,patio,4,20:00,available,2026-11-27T18:00:00+05:30
+T-04,indoor,6,20:00,available,2026-11-27T18:00:00+05:30
+T-05,patio,2,20:30,available,2026-11-27T18:00:00+05:30
+T-06,private_dining,10,20:00,available,2026-11-27T18:00:00+05:30
+T-07,indoor,4,21:00,held,2026-11-27T18:00:00+05:30

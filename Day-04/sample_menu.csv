@@ -1,0 +1,15 @@
+item_id,name,category,price_inr,dietary_tags,allergens,spice_level,is_available,last_verified_at,source_record_id
+M-01,Smoked Paneer Tikka,Starters,380,veg|gluten_free,dairy,medium,true,2026-11-27T18:00:00+05:30,POS-101
+M-02,Jain Dal Tadka,Mains,320,veg|jain|gluten_free,none,mild,true,2026-11-27T18:00:00+05:30,POS-102
+M-03,Crispy Lotus Stem Honey Chilli,Starters,340,veg|vegan,soy|sesame,medium,true,2026-11-27T18:00:00+05:30,POS-103
+M-04,Wood-Fired Margherita Pizza,Mains,450,veg,dairy|gluten,mild,true,2026-11-27T18:00:00+05:30,POS-104
+M-05,Malabar Pepper Chicken Roast,Starters,460,gluten_free,none,spicy,true,2026-11-27T18:00:00+05:30,POS-105
+M-06,Charcoal Butter Chicken,Mains,520,gluten_free,dairy|nuts,mild,true,2026-11-27T18:00:00+05:30,POS-106
+M-07,Truffle Mushroom Risotto,Mains,620,veg|gluten_free,dairy,mild,false,2026-11-27T18:00:00+05:30,POS-107
+M-08,Garlic Butter Naan,Breads,110,veg,dairy|gluten,mild,true,2026-11-27T18:00:00+05:30,POS-108
+M-09,Millet Bhakri (Gluten-Free),Breads,95,veg|vegan|jain|gluten_free,none,mild,true,2026-11-27T18:00:00+05:30,POS-109
+M-10,Hyderabadi Subz Dum Biryani,Mains,440,veg,dairy|nuts,medium,true,2026-11-27T18:00:00+05:30,POS-110
+M-11,Cardamom Pistachio Kulfi,Desserts,260,veg|gluten_free,dairy|nuts,mild,true,2026-11-27T18:00:00+05:30,POS-111
+M-12,Dark Chocolate Coconut Tart,Desserts,310,veg|vegan,none,mild,true,2026-11-27T18:00:00+05:30,POS-112
+M-13,Fresh Lime & Mint Cooler,Beverages,220,veg|vegan|jain|gluten_free,none,mild,true,2026-11-27T18:00:00+05:30,POS-113
+M-14,Kokum Ginger Fizz,Beverages,240,veg|vegan|jain|gluten_free,none,mild,true,2026-11-27T18:00:00+05:30,POS-114

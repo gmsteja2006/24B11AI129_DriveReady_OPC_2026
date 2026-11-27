@@ -1,0 +1,17 @@
+# DriveReady OPC 2026 — DineMate AI (Restaurant Edition)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.local
+*.db
+*.sqlite3
+.ipynb_checkpoints/
+.pytest_cache/
+dist/
+build/
+*.log
